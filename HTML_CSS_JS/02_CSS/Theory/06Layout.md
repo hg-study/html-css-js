@@ -100,7 +100,7 @@
 | `grid-template-rows` | 행 높이를 공백으로 나열<br>`grid-template-rows: 1fr 1fr 1fr;` | 행 구조 |
 | `grid-template-areas` | 영역 이름을 행 단위 문자열로 나열<br>`grid-template-areas: 'header header' 'sidebar main';` | 영역 이름으로 배치 정의 |
 | `grid-area` | 자식에 영역 이름 지정<br>`grid-area: header;` | 자식이 차지할 영역 |
-| `justify-items` `align-items` | **center / start / end / stretch**<br>`justify-items`: 가로, `align-items`: 세로 | 셀 안에서 아이템 정렬 |
+| `justify-items`<br>`align-items` | **center / start / end / stretch**<br>`justify-items`: 가로, `align-items`: 세로 | 셀 안에서 아이템 정렬 |
 
 <br>
 

@@ -82,7 +82,7 @@
 | `:active` | 요소를 클릭하는 순간의 상태를 선택한다<br>`.btn:active { opacity: 0.6; }` |
 | `:visited` | 이미 방문한 링크를 선택한다. `a` 태그의 `href`가 방문 기록에 있을 때 적용된다<br>`.btn:visited { color: tomato; }` |
 | `:checked` | 체크된 `checkbox`, `radio`를 선택한다<br>`input[type="checkbox"]:checked+label { background-color: lightseagreen; }` |
-| `:first-child` `:last-child` | 형제 요소 중 첫 번째, 마지막 요소를 선택한다<br>`li:first-child { margin-top: 0; }` |
+| `:first-child`<br>`:last-child` | 형제 요소 중 첫 번째, 마지막 요소를 선택한다<br>`li:first-child { margin-top: 0; }` |
 | `:nth-child(n)` | 형제 요소 중 n번째 요소를 선택한다. `2n`은 짝수번째, `2n+1`은 홀수번째다<br>`li:nth-child(2n) { color: gray; }` |
 
 <br>
